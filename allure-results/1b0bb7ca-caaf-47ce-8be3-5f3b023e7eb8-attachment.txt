@@ -1,0 +1,25 @@
+{
+  firstname: 'Mark',
+  lastname: 'Smith',
+  totalprice: 790,
+  depositpaid: false,
+  bookingdates: { checkin: '2020-05-14', checkout: '2025-09-04' }
+}
+[
+  { bookingid: 9 },    { bookingid: 18 },   { bookingid: 76 },
+  { bookingid: 153 },  { bookingid: 244 },  { bookingid: 321 },
+  { bookingid: 413 },  { bookingid: 507 },  { bookingid: 600 },
+  { bookingid: 691 },  { bookingid: 773 },  { bookingid: 863 },
+  { bookingid: 948 },  { bookingid: 1031 }, { bookingid: 1120 },
+  { bookingid: 1207 }, { bookingid: 1288 }, { bookingid: 1375 },
+  { bookingid: 1467 }, { bookingid: 1558 }, { bookingid: 1643 },
+  { bookingid: 1737 }, { bookingid: 1819 }, { bookingid: 1908 },
+  { bookingid: 1995 }, { bookingid: 2081 }, { bookingid: 2169 },
+  { bookingid: 2257 }, { bookingid: 2344 }, { bookingid: 2433 },
+  { bookingid: 2520 }, { bookingid: 2609 }, { bookingid: 2695 },
+  { bookingid: 2788 }, { bookingid: 2872 }, { bookingid: 2955 },
+  { bookingid: 3046 }, { bookingid: 3133 }, { bookingid: 3219 },
+  { bookingid: 3313 }, { bookingid: 3400 }, { bookingid: 3486 },
+  { bookingid: 3569 }, { bookingid: 3660 }, { bookingid: 3749 },
+  { bookingid: 3832 }, { bookingid: 3926 }
+]
