@@ -1,0 +1,21 @@
+POST Response Body: {
+  bookingid: 4022,
+  booking: {
+    firstname: 'Tanner',
+    lastname: 'Sincara',
+    totalprice: 311,
+    depositpaid: false,
+    bookingdates: { checkin: '2026-12-06', checkout: '2026-12-11' },
+    additionalneeds: 'Lunch'
+  }
+}
+GET Response Body: {
+  firstname: 'Tanner',
+  lastname: 'Sincara',
+  totalprice: 311,
+  depositpaid: false,
+  bookingdates: { checkin: '2026-12-06', checkout: '2026-12-11' },
+  additionalneeds: 'Lunch'
+}
+POST Token Response Body: { token: 'a0df4611bab2a4d' }
+POST Token Body: a0df4611bab2a4d

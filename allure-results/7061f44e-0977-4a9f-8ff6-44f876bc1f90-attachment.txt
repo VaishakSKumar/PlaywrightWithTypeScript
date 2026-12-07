@@ -1,0 +1,38 @@
+POST Response Body: {
+  bookingid: 2291,
+  booking: {
+    firstname: 'Tanner',
+    lastname: 'Sincara',
+    totalprice: 311,
+    depositpaid: false,
+    bookingdates: { checkin: '2026-12-06', checkout: '2026-12-11' },
+    additionalneeds: 'Lunch'
+  }
+}
+GET Response Body: {
+  firstname: 'Tanner',
+  lastname: 'Sincara',
+  totalprice: 311,
+  depositpaid: false,
+  bookingdates: { checkin: '2026-12-06', checkout: '2026-12-11' },
+  additionalneeds: 'Lunch'
+}
+POST Token Response Body: { token: '4611ed5e349a1a1' }
+POST Token Body: 4611ed5e349a1a1
+PATCH Response Body: {
+  firstname: 'Robert',
+  lastname: 'Hunter',
+  totalprice: 311,
+  depositpaid: false,
+  bookingdates: { checkin: '2026-12-06', checkout: '2026-12-11' },
+  additionalneeds: 'Lunch'
+}
+PUT Response Body: {
+  firstname: 'Tiffany',
+  lastname: 'Hunter',
+  totalprice: 368,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-11-26', checkout: '2026-12-07' },
+  additionalneeds: 'Dinner'
+}
+Bad Request

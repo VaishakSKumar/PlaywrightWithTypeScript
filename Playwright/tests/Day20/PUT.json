@@ -1,0 +1,11 @@
+{
+    "firstname" : "Tiffany",
+    "lastname" : "Hunter",
+    "totalprice" : 368,
+    "depositpaid" : true,
+    "bookingdates" : {
+        "checkin" : "2026-11-26",
+        "checkout" : "2026-12-07"
+    },
+    "additionalneeds" : "Dinner"
+}
