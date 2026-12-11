@@ -1,0 +1,18 @@
+{
+  args: {},
+  headers: {
+    Accept: '*/*',
+    'Accept-Encoding': 'gzip,deflate,br',
+    'Content-Length': '235',
+    'Content-Type': 'multipart/form-data; boundary=----WebKitFormBoundaryQLzntQTC8OBnydjY',
+    Host: 'httpbin.org',
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Safari/537.36'
+  },
+  method: 'POST',
+  origin: '2406:7400:ff03:ce93:4cf3:6ff9:aa7d:263d',
+  url: 'https://httpbin.org/post',
+  data: '',
+  files: { file: 'Welcome TypeScript\r\nWelcome JAVA\r\nWelcome Playwright' },
+  form: {},
+  json: null
+}
